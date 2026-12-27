@@ -135,3 +135,8 @@ dialog:has(#entry){width:min(490px,100% - 12px);padding:18px}
 .pair:has(:disabled){opacity:.3;cursor:default}
 .pair input:disabled{cursor:default}
 @media(max-width:390px){.hand{gap:6px}.columns span{font-size:12px}.picker select{padding-left:7px}.picker svg{right:4px}}
+.hand input[type=number]:focus{outline:2px solid var(--mint);background:#162d2c}
+.hand input[type=number]{scroll-margin-block:10px 128px;font-size:17px;font-weight:800}
+.pointNav{display:flex;align-items:center;justify-content:space-between;position:sticky;bottom:66px;z-index:1;background:#202a35;border-radius:12px;margin-top:6px}
+.pointNav button{color:var(--mint);height:44px;min-width:62px;font-size:14px}
+.pointNav span{color:white;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
